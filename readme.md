@@ -1,5 +1,5 @@
-Twitter:
-https://x.com/yanagi_lpc
-HP:
+# Hi there!
+### I'm yanagi.
 
-https://yana-lp.f5.si/
+I enjoy making small tools, running my own server, and exploring old computers.
+I'm interested in Linux, vintage Macs, and open-source software.
